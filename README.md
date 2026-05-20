@@ -1,2 +1,9 @@
-# quick-log-parser-helper-52
-A simple log parser project
+# Log Parser
+
+A simple log parser project.
+\n
+## Getting Started
+
+```bash
+python app.py
+```
